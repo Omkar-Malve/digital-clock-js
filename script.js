@@ -1,8 +1,9 @@
 const clockResult = document.querySelector("#clock");
-    
-setInterval(function() {
-    let date = new Date();
-    clockResult.innerHTML = date.toLocaleTimeString();
-}, 1000);
 
+function updateClock() {
+    const date = new Date();
+    clockResult.textContent = date.toLocaleTimeString();
+}
 
+updateClock();
+setInterval(updateClock, 1000);
